@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 26 January 🇮🇳</title>
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ff9933,#ffffff,#138808);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  border-radius:20px;
+  padding:20px;
+  width:95%;
+  max-width:420px;
+  text-align:center;
+  box-shadow:0 0 25px rgba(0,0,0,0.2);
+}
+
+h1{
+  margin:10px 0;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 5px orange;}
+  to{ text-shadow:0 0 20px green;}
+}
+
+.sender{
+  font-size:17px;
+  margin-bottom:10px;
+  color:#444;
+}
+
+img{
+  width:100%;
+  border-radius:15px;
+  margin:15px 0;
+  animation: zoom 6s infinite alternate;
+}
+
+@keyframes zoom{
+  from{transform:scale(1);}
+  to{transform:scale(1.05);}
+}
+
+input{
+  width:90%;
+  padding:12px;
+  font-size:16px;
+  border-radius:10px;
+  border:2px solid #ff9933;
+  outline:none;
+}
+
+button{
+  margin-top:12px;
+  padding:12px 22px;
+  font-size:16px;
+  border:none;
+  border-radius:10px;
+  background:#138808;
+  color:white;
+  cursor:pointer;
+}
+
+.result{
+  margin-top:15px;
+  word-break:break-all;
+  font-size:14px;
+}
+
+.whatsapp{
+  display:inline-block;
+  margin-top:12px;
+  padding:10px 20px;
+  background:#25D366;
+  color:white;
+  text-decoration:none;
+  border-radius:25px;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🇮🇳 Happy 26 January 🇮🇳</h1>
+
+  <div class="sender" id="senderText"></div>
+
+  <!-- IMAGE -->
+  <img src="26 January jpg" alt="26 January">
+
+  <!-- NAME INPUT -->
+  <input type="text" id="name" placeholder="Apna naam likhiye 🇮🇳">
+  <br>
+  <button onclick="generateLink()">🎉 Link Banaye</button>
+
+  <div class="result" id="output"></div>
+</div>
+
+<script>
+// URL se naam read karo
+const params = new URLSearchParams(window.location.search);
+const senderName = params.get("name");
+
+if(senderName){
+  document.getElementById("senderText").innerHTML =
+    "✨ Ye shubhkamnayein <b>" + decodeURIComponent(senderName) + "</b> ki taraf se ✨";
+}
+
+// Link generate + WhatsApp share
+function generateLink(){
+  const name = document.getElementById("name").value.trim();
+  if(name === ""){
+    alert("Kripya apna naam likhiye");
+    return;
+  }
+
+  const link =
+    window.location.origin +
+    window.location.pathname +
+    "?name=" + encodeURIComponent(name);
+
+  const whatsappMsg =
+    "🇮🇳 Happy 26 January 🇮🇳%0A" +
+    "Ye shubhkamnayein *" + name + "* ki taraf se 🇮🇳%0A" +
+    link;
+
+  document.getElementById("output").innerHTML = `
+    <div>👉 Share link:</div>
+    <a href="${link}" target="_blank">${link}</a><br><br>
+    <a class="whatsapp" href="https://wa.me/?text=${whatsappMsg}" target="_blank">
+      WhatsApp par share kare
+    </a>
+  `;
+}
+</script>
+
+</body>
+</html>
+<script async="async" data-cfasync="false" src="https://pl26996264.effectivegatecpm.com/bf1f3145e4ee8625b44a01f52f3c991b/invoke.js"></script>
+<div id="container-bf1f3145e4ee8625b44a01f52f3c991b"></div>
